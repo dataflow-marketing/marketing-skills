@@ -10,7 +10,7 @@ So now each group of skills gets its own repo. They are private while I test the
 
 ## The groups
 
-Each group is a set of skills for one kind of work. All are private while I test them. Some are still being made.
+Each group is a set of skills for one kind of work. They are private while I test them.
 
 | Group | Skills | What it is for | Status |
 |---|---|---|---|
@@ -19,10 +19,11 @@ Each group is a set of skills for one kind of work. All are private while I test
 | plan | 22 | Keep a marketing plan: what you plan, what happened and a summary | Private |
 | site checks | 11 | Read a website and check it: links, sitemap and empty pages | Private |
 | words | 7 | Write posts, shares and messages, checked against your own words | Private |
-| market | 7 | Watch similar businesses and see what has changed | Private |
+| market | 2 | Watch similar businesses and see what has changed | Private |
 | cloudflare | 5 | Count a site's visits, pages and referrers | Private |
 | inbox | 3 | Gather messages and find the ones to answer | Private |
-| tell me | 2 | Show or email you what a run found | Private |
+| tell me | 2 | Show or email you what a run found | Not started |
+| recipes | 2 | Skills that use the other groups' skills in order | Private |
 
 ## The method
 
