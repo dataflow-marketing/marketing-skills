@@ -8,6 +8,22 @@ That was a good learning. I was expecting one repo to do too many things.
 
 So now each group of skills gets its own repo. They are private while I test them in real work. Each one goes public once it is ready.
 
+## The groups
+
+Each group is a set of skills for one kind of work. All are private while I test them. Some are still being made.
+
+| Group | Skills | What it is for | Status |
+|---|---|---|---|
+| clips | 6 | Turn a long recording into short clips ready to post | Private |
+| ghost | 20 | Read and change a Ghost site: members, posts, emails, tags and fields | Private |
+| plan | 22 | Keep a marketing plan: what you plan, what happened and a summary | Private |
+| site checks | 11 | Read a website and check it: links, sitemap and empty pages | Private |
+| words | 7 | Write posts, shares and messages, checked against your own words | Private |
+| market | 7 | Watch similar businesses and see what has changed | Private |
+| cloudflare | 5 | Count a site's visits, pages and referrers | Private |
+| inbox | 3 | Gather messages and find the ones to answer | Private |
+| tell me | 2 | Show or email you what a run found | Private |
+
 ## The method
 
 One learning from this work was a simpler method.
